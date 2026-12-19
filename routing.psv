@@ -1,0 +1,18 @@
+react-architecture|Раздели React на модули и запрети закрытые импорты.
+typescript-standards|Убери any и сузь unknown в TypeScript.
+react-performance|Измерь задержку рендера React и оцени виртуализацию.
+react-state-management|Как изолировать кеш React Query по арендатору?
+react-security|Проверь React на XSS и CSRF при cookie-сессии.
+react-api-integration|Сделай клиент React по OpenAPI ASP.NET с AbortSignal.
+react-testing|Напиши компонентные тесты и E2E для React.
+react-accessibility|Проверь управление фокусом и доступность React-диалога.
+react-design-system|Спроектируй токены и варианты кнопки в React-библиотеке.
+react-forms|Реализуй валидацию и повторную отправку React-формы.
+react-runtime-internals|Объясни Fiber, batching и деоптимизацию V8 в React.
+frontend-build|Настрой production-сборку Vite и проверь размеры чанков.
+react-api-integration+aspnet-api-review|Отдельно проверь серверный binding ASP.NET и реализуй React-клиент OpenAPI.
+react-forms+react-testing|Реализуй валидацию React-формы и отдельно напиши комплект компонентных тестов.
+dotnet-security|Проверь серверную авторизацию C# даже при скрытой кнопке React.
+react-runtime-internals|Почему memo не останавливает обновление Context? Только объяснение React.
+none|Придумай имя домашнему коту.
+none|Сколько минут в трёх часах?
